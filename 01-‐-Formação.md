@@ -24,3 +24,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 8 - [Ubiquiti Broadband Wireless Admin UBWA airMAX](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 9 - [Ubiquiti Enterprise Wireless Admin UEWA - UniFi Avançado](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 
+**Outros**
+
+[PONTO A PONTO PASSO A PASSO - Litebeam](https://www.youtube.com/playlist?list=PL6W3NKh7L7MjIOLqiBHN86PfQIb6soNJY) <br> 
+
