@@ -28,3 +28,4 @@
 [Como Configurar PTP com Rádios airMAX AC](https://www.youtube.com/watch?v=zFeYitn7bjI&list=PLTz4biNiG0NQCzAcRB6F3YOPdQEzgs94t) - [[TOP]] <br>
 [Como configurar nanostation loco m5 (para sua loja, ou compartilha com a vizinhança)](https://www.youtube.com/watch?v=jOx_b4kw9SA) <br>
 [como compartilhar internet com vizinho 2019 nanostation](https://www.youtube.com/watch?v=bRx2whezNuE) <br>
+[WiFi nanostation loco m5](https://www.youtube.com/watch?v=TwkkyWOOllA) <br>
