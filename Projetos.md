@@ -1,5 +1,8 @@
 **Projetos de Redes Wifi**
 
+[Conhecendo o Design Center](https://www.youtube.com/watch?v=BXvIleDa2DE) <br>
+[Como Fazer Projeto Completo UniFi - PLATAFORMA GRATUITA - UniFi Design Center](https://www.youtube.com/watch?v=pjRhL1oQaYw) <br>
+
 [COmo criar Rede Wi-fi do Zero](https://www.youtube.com/watch?v=9CFVwGOLukk&list=PL3Sj98RICiBED6cat7A-f64dIOm1ok5Ov) <br>
 [Como Montar uma Rede Corporativa na Pequena Empresa?](https://www.youtube.com/watch?v=vLkCiHcCJgo) <br>
 [Como Instalar e Configurar UniFi - Access Point Ubiquiti - AP Unifi Nano HD Até 200 Clientes](https://www.youtube.com/watch?v=tpGy61b_g_0) <br>
