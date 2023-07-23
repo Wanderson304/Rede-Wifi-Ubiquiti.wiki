@@ -26,4 +26,5 @@
 [Unboxing CPEs LTU para Planos de 200 Mega](https://www.youtube.com/watch?v=WYUM5w3F3J4) <br>
 [Guia Completo Antenas Setoriais Ubiquiti](https://www.youtube.com/watch?v=JdZ_sjHx9cs) <br>
 [Como Configurar PTP com Rádios airMAX AC](https://www.youtube.com/watch?v=zFeYitn7bjI&list=PLTz4biNiG0NQCzAcRB6F3YOPdQEzgs94t) - [[TOP]] <br>
-
+[Como configurar nanostation loco m5 (para sua loja, ou compartilha com a vizinhança)](https://www.youtube.com/watch?v=jOx_b4kw9SA) <br>
+[como compartilhar internet com vizinho 2019 nanostation](https://www.youtube.com/watch?v=bRx2whezNuE) <br>
