@@ -6,3 +6,4 @@
 [Mactelecom Networks](https://www.youtube.com/@MactelecomNetworks)  Canal Youtube [[TOP]<br>
 [Leonardo Vieira ](https://www.youtube.com/@LeoMikrotik) <br>
 [CUBES](https://www.youtube.com/@CUBEScorp/videos) - Canal Youtube<br>
+[Anderson dk net telecom](https://www.youtube.com/@andersondknettelecom5234) <br>
