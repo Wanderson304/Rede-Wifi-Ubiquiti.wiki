@@ -8,6 +8,7 @@ Associado a [Redes-FTTH - Provedor](https://github.com/Wanderson304/GSTI-Redes/w
 Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
 Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
 
+0 - [Curso oficial Ubiquit](https://cursoseventos.nic.br/curso/curso-wifi-ubiquiti-nicbr/?fbclid=IwAR1OQe6Bh8aPC9OTIQJgeztTBEpGldlRJsnO9w3vayOMZ0xUGdoFlZ8hr0E) <br>
 0 - [CURSO GRATUITO DE UNIFI](https://medium.com/ubntbr/curso-gratuito-de-unifi-4d76d8b36703) <br>
 1 - [Ubiquiti Unifi Network](https://www.udemy.com/course/cursounifinetwork/) <br>
 1 - [Tutorial Ubiquiti UniFi Controladoras Físicas na Nuvem Híbrid](https://www.youtube.com/watch?v=YTUAID_3aUM&list=PLITxF8fveIicLXYF0WjFgWee2i8efCLtW) <br>
