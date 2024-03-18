@@ -9,7 +9,7 @@ Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes
 Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
 
 0 - [Curso oficial Ubiquit](https://cursoseventos.nic.br/curso/curso-wifi-ubiquiti-nicbr/?fbclid=IwAR1OQe6Bh8aPC9OTIQJgeztTBEpGldlRJsnO9w3vayOMZ0xUGdoFlZ8hr0E) - [[Presencial]] <br>
-0 - [CURSO GRATUITO DE UNIFI](https://www.youtube.com/watch?v=0K5Mo0H4Igk&list=PLTz4biNiG0NTGZRPOFW_4KXUEZiK7KtRM&index=1) - ... <br>
+0 - [CURSO GRATUITO DE UNIFI](https://www.youtube.com/watch?v=0K5Mo0H4Igk&list=PLTz4biNiG0NTGZRPOFW_4KXUEZiK7KtRM&index=1) - Aula 03 - ... <br>
 1 - [Ubiquiti Unifi Network](https://www.udemy.com/course/cursounifinetwork/) <br>
 1 - [Tutorial Ubiquiti UniFi Controladoras Físicas na Nuvem Híbrid](https://www.youtube.com/watch?v=YTUAID_3aUM&list=PLITxF8fveIicLXYF0WjFgWee2i8efCLtW) <br>
 1 - [Master Class: Fundamentos de RF que Você Deve Saber para ter Sucesso em Wi-Fi](https://www.youtube.com/watch?v=HeYete0YMok&t=12s) <br>
