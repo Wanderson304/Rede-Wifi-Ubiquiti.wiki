@@ -14,6 +14,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 1 - [Tutorial Ubiquiti UniFi Controladoras Físicas na Nuvem Híbrid](https://www.youtube.com/watch?v=YTUAID_3aUM&list=PLITxF8fveIicLXYF0WjFgWee2i8efCLtW) <br>
 1 - [Master Class: Fundamentos de RF que Você Deve Saber para ter Sucesso em Wi-Fi](https://www.youtube.com/watch?v=HeYete0YMok&t=12s) <br>
 1 - [BOOTCAMP UNIFI COM LEONARDO VIEIRA](https://www.youtube.com/watch?v=8hp5GqD5oew&list=PLD53z3_SAbsvVuE1n8RySUIAHia5S5pwF) <br>
+1 - [COMO CONFIGURAR REDES WIFI NA CONTROLLER UBIQUITI](https://www.youtube.com/watch?v=k9OzjHRCMJw&list=PLvYfYIWBqC5k80dZr5fjd260ulSaEadSC&index=3) <br>
 
 2.0 - [AULA 1 - O QUE TODO ESPECIALISTA PRECISA DOMINAR](https://www.youtube.com/watch?v=LOMD7jtGR5g) <br>
 2.0 - [AULA 2 - COMO IMPLEMENTAR SEGURANÇA NA REDE](https://www.youtube.com/watch?v=ofWhp-LwBM8) <br>
