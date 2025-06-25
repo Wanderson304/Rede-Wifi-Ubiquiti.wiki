@@ -34,4 +34,5 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 **Outros**
 
 [PONTO A PONTO PASSO A PASSO - Litebeam](https://www.youtube.com/playlist?list=PL6W3NKh7L7MjIOLqiBHN86PfQIb6soNJY) <br> 
+[Como configurar VLAN no Roteador MikroTik e AP UniFi | LEONARDO VIEIRA](https://www.youtube.com/watch?v=bvzKdIDYLJU) - [[2025]] <br>
 
