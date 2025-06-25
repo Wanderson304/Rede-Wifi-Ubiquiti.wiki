@@ -19,6 +19,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 2.0 - [AULA 1 - O QUE TODO ESPECIALISTA PRECISA DOMINAR](https://www.youtube.com/watch?v=LOMD7jtGR5g) <br>
 2.0 - [AULA 2 - COMO IMPLEMENTAR SEGURANÇA NA REDE](https://www.youtube.com/watch?v=ofWhp-LwBM8) <br>
 2.0 - [AULA 3 - IMPLEMENTANDO WI-FI COMO UM ESPECIALISTA](https://www.youtube.com/watch?v=qLbokwZjtPY)
+2.0 - [CURSO COMPLETO UBIQUITI UNIFI](https://www.youtube.com/playlist?list=PLITxF8fveIicLXYF0WjFgWee2i8efCLtW) <br>
 
 2.1 - [Ubiquiti Enterprise Wireless with LABS](https://www.udemy.com/course/cursounifinetwork/) <br>
 3 - [Unifi](https://www.youtube.com/watch?v=9CFVwGOLukk&list=PL3Sj98RICiBED6cat7A-f64dIOm1ok5Ov) <br>
