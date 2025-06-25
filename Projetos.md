@@ -18,6 +18,8 @@
 [Case de Sucesso: Hotspot Wi-Fi em Praças Públicas com UniFi](https://www.youtube.com/watch?v=cITGmIvnqlI) <br>
 [Case de Sucesso: Rede 100% UniFi no Hospital CMO em Goiás](https://www.youtube.com/watch?v=yXqRbbyBVfc&t=3s) <br>
 [Como Montar um Provedor via Rádio 100% Ubiquiti](https://www.youtube.com/watch?v=ienKmEZ7um4) <br>
+[[Projeto WiFi | MikroTik + UniFi](https://www.youtube.com/playlist?list=PLxU94wRRr-7xkvOapzNhJTgA-EqZvle3d) - [[TOP]] <br>
+
 [Como Configurar PTP com Rádios airMAX AC](https://www.youtube.com/watch?v=zFeYitn7bjI&list=PLTz4biNiG0NQCzAcRB6F3YOPdQEzgs94t) <br>
 [Instalei uma UniFi na Praça! #wifi6](https://www.youtube.com/hashtag/wifi6)  <br>
 [#ubiquiti](https://www.youtube.com/hashtag/ubiquiti)  <br>
