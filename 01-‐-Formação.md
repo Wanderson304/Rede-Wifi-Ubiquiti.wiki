@@ -26,6 +26,8 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 4 - [Ubiquiti](https://cursostelecom.com.br/course/ubiquiti-basico-provedores/) <br>
 4.1 - [Projeto Wi-fi](https://dashboard.kiwify.com.br/course/44c46372-b9f3-4697-89df-dc6e1f34ce6a?lesson=e118e26d-e10f-4988-8e3c-6534ab113c7a) <br>
 
+Siga para [Projetos](https://github.com/Wanderson304/Rede-Wifi-Ubiquiti/wiki/Projetos) <br>
+
 **Wi-fi Enterprise**
 
 5 - [Ubiquiti Operacional Provider](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
