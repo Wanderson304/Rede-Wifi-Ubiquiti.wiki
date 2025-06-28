@@ -18,13 +18,13 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 
 2.0 - [AULA 1 - O QUE TODO ESPECIALISTA PRECISA DOMINAR](https://www.youtube.com/watch?v=LOMD7jtGR5g) <br>
 2.0 - [AULA 2 - COMO IMPLEMENTAR SEGURANÇA NA REDE](https://www.youtube.com/watch?v=ofWhp-LwBM8) <br>
-2.0 - [AULA 3 - IMPLEMENTANDO WI-FI COMO UM ESPECIALISTA](https://www.youtube.com/watch?v=qLbokwZjtPY)
+2.0 - [AULA 3 - IMPLEMENTANDO WI-FI COMO UM ESPECIALISTA](https://www.youtube.com/watch?v=qLbokwZjtPY) <br>
 2.0 - [CURSO COMPLETO UBIQUITI UNIFI](https://www.youtube.com/playlist?list=PLITxF8fveIicLXYF0WjFgWee2i8efCLtW) <br>
 
 2.1 - [Ubiquiti Enterprise Wireless with LABS](https://www.udemy.com/course/cursounifinetwork/) <br>
 3 - [Unifi](https://www.youtube.com/watch?v=9CFVwGOLukk&list=PL3Sj98RICiBED6cat7A-f64dIOm1ok5Ov) <br>
 4 - [Ubiquiti](https://cursostelecom.com.br/course/ubiquiti-basico-provedores/) <br>
-4.1 - [Aprenda a Gerenciar sua Rede Ubiquiti - UNMS para Provedores](https://www.udemy.com/course/ubiquiti-unms/) <br>
+4.1 - [Projeto Wi-fi](https://dashboard.kiwify.com.br/course/44c46372-b9f3-4697-89df-dc6e1f34ce6a?lesson=e118e26d-e10f-4988-8e3c-6534ab113c7a) <br>
 
 5 - [Ubiquiti Operacional Provider](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 6 - [Ubiquiti Total Provider ](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
