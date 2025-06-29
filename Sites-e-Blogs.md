@@ -8,3 +8,7 @@
 [CUBES](https://www.youtube.com/@CUBEScorp/videos) - Canal Youtube<br>
 [Anderson dk net telecom](https://www.youtube.com/@andersondknettelecom5234) <br>
 [Comunidade Oficial no Facebook](https://www.facebook.com/groups/unifinetwork/) <br>
+
+**Sistemas de Hotspot**
+
+[https://www.wifiliberado.com.br/revendas-wifi-social-white-label#](https://www.wifiliberado.com.br/revendas-wifi-social-white-label#) <br>
