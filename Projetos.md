@@ -22,6 +22,7 @@
 
 [Como Configurar PTP com Rádios airMAX AC](https://www.youtube.com/watch?v=zFeYitn7bjI&list=PLTz4biNiG0NQCzAcRB6F3YOPdQEzgs94t) <br>
 [Instalei uma UniFi na Praça! #wifi6](https://www.youtube.com/hashtag/wifi6)  <br>
+[COMO FAZER PONTO A PONTO COM ANTENA LITE BEAM AC](https://www.youtube.com/watch?v=89dc0rN9rV4) - [[BASE]] <br>
 [#ubiquiti](https://www.youtube.com/hashtag/ubiquiti)  <br>
 [XX Gincana Motocicleta São José da Tapera Alagoas.](https://www.youtube.com/watch?v=_DU3m01sNdQ) <br>
 [Provedor Mostrando na Prática Planos de 30Mb no Rádio AirMAX AC](https://www.youtube.com/watch?v=QEmaNbyg73Y) <br>
