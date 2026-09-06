@@ -30,15 +30,19 @@ Siga para [Projetos](https://github.com/Wanderson304/Rede-Wifi-Ubiquiti/wiki/Pro
 
 **Wi-fi Enterprise**
 
+Associado a [Rede-Wifi-Ubiquiti/Projetos](https://github.com/Wanderson304/Rede-Wifi-Ubiquiti/wiki/Projetos) <br>
+
 5 - [Ubiquiti Operacional Provider](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 6 - [Ubiquiti Total Provider ](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 7 - [Ubiquiti Broadband Wireless Specialist (UBWS)](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 8 - [Ubiquiti Broadband Wireless Admin UBWA airMAX](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 9 - [Ubiquiti Enterprise Wireless Admin UEWA - UniFi Avançado](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 
-**Outros**
-
 [PONTO A PONTO PASSO A PASSO - Litebeam](https://www.youtube.com/playlist?list=PL6W3NKh7L7MjIOLqiBHN86PfQIb6soNJY) <br> 
 [COMO FAZER PONTO A PONTO COM ANTENA LITE BEAM AC](https://www.youtube.com/watch?v=89dc0rN9rV4) <br>
 [Como configurar VLAN no Roteador MikroTik e AP UniFi | LEONARDO VIEIRA](https://www.youtube.com/watch?v=bvzKdIDYLJU) - [[2025]] <br>
+
+**Outros**
+
+???? 
 
